@@ -2,26 +2,34 @@
 title: "First Version Controlled Project"
 author: "Adithya"
 date: "2026-07-05"
-output: html_document
+output:
+  word_document: default
+  pdf_document: default
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
 ```
 
-My _*first*_ version controlled project in RStudio. 
+This markdown file documents my first attempts of using git and github to version control an RStudio project.
+
+This report will involve modifying it, staging, committing and then pushing to GitHub.
 
 Let's create a test plot!
 
 # Test Plot
 ## Summarising the cars dataset
 ```{r cars}
+str(cars)
 summary(cars)
 ```
 
-## Plottin
+## Plotting
 
 
-```{r cars, echo=FALSE, test-plot}
-plot(cars)
+```{r cars, test-plot}
+plot(cars, col = "red", xlab = "speed (mph)", ylab = "distance (miles)")
 ```
+```{r, cars-summary}
+library(knitr)
+kable(summary(cars))
