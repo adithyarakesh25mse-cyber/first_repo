@@ -1,0 +1,27 @@
+---
+title: "First Version Controlled Project"
+author: "Adithya"
+date: "2026-07-05"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+My _*first*_ version controlled project in RStudio. 
+
+Let's create a test plot!
+
+# Test Plot
+## Summarising the cars dataset
+```{r cars}
+summary(cars)
+```
+
+## Plottin
+
+
+```{r cars, echo=FALSE, test-plot}
+plot(cars)
+```
